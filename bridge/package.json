@@ -1,0 +1,17 @@
+{
+  "name": "chatcards-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.1",
+    "discord.js": "14.28.1",
+    "dotenv": "18.0.10",
+    "pino": "10.4.0",
+    "qrcode-terminal": "0.12.0",
+    "ws": "8.23.2"
+  }
+}
