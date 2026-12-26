@@ -25,9 +25,9 @@ public class Config {
     }
 
     // monochrome palette
-    static int bg() { return light ? 0xF0F2F2F2 : 0xF00C0C0C; }
-    static int fg() { return light ? 0xFF0C0C0C : 0xFFF2F2F2; }
+    private static boolean whitePaper;
+    static void theme() { whitePaper = get.light; }
+    static int bg() { return whitePaper ? 0xF0F2F2F2 : 0xF00C0C0C; }
+    static int fg() { return whitePaper ? 0xFF0C0C0C : 0xFFF2F2F2; }
     static int dim() { return 0xFF808080; }
-    private static boolean light;
-    static void theme() { light = get.light; }
 }
